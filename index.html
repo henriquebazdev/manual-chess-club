@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Completo de Xadrez</title>
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>CHESS CLUB</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#board">O Tabuleiro</a>
+                    </li>
+                    <li>
+                        <a href="#pieces">As Peças</a>
+                    </li>
+                    <li>
+                        <a href="#special-movements">Movimentos Especiais</a>
+                    </li>
+                    <li>
+                        <a href="#check-checkmate">Regras de Xeque e Xeque-Mate</a>
+                    </li>
+                    <li>
+                        <a href="#draws">Empates</a>
+                    </li>
+                    <li>
+                        <a href="#objective">Objetivo do Jogo</a>
+                    </li>
+                    <li>
+                        <a href="#labels-rules">Etiqueta e Regras Oficiais</a>
+                    </li>
+                    <li>
+                        <a href="#tips">Dicas para Iniciantes</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="board">
+            <div class="container">
+                <article>
+                    <h2>O Tabuleiro</h2>
+                    <ul>
+                        <p>O tabuleiro tem 64 casas (8x8), alternando claro e escuro.</p>
+                        <p>Deve ser posicionado de forma que cada jogador tenha uma casa clara no canto inferior direito.</p>
+                        <p>As colunas são chamadas de “a” a “h”</p>
+                        <p>As fileiras são numeradas de 1 a 8.</p>
+                        <p>Cada casa pode ser identificada por uma coordenada (ex.: e4, h7).</p>
+                    </ul>
+                </article>
+                <img class="border" src="./images/board.png" alt="Tabuleiro de xadrez">
+            </div>
+        </section>
+        <section id="pieces">
+            <div class="container">
+                <article>
+                    <h2>As Peças</h2>
+                    <p>Cada jogador começa com 16 peças: 8 peões, 2 torres, 2 cavalos, 2 bispos, 1 dama e 1 rei.</p>
+                    <ul>
+                        <li>
+                            <img src="./images/king.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Rei:</strong> move-se 1 casa em qualquer direção, mas não pode ir para uma casa atacada</p>
+                        </li>
+                        <li>
+                            <img src="./images/queen.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Dama:</strong> move-se em qualquer direção (vertical, horizontal ou diagonal).</p>
+                        </li>
+                        <li>
+                            <img src="./images/bishop.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Bispo:</strong> move-se apenas na diagonal, quantas casas quiser.</p>
+                        </li>
+                        <li>
+                            <img src="./images/horse.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Cavalo:</strong> move-se em “L” e pode saltar sobre peças.</p>
+                        </li>
+                        <li>
+                            <img src="./images/tower.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Torre:</strong> move-se em linha reta, na horizontal ou vertical, quantas casas quiser. Participa do roque.</p>
+                        </li>
+                        <li>
+                            <img src="./images/pawn.png" alt="Peça do Rei no Xadrez">
+                            <p><strong>Peão:</strong> move-se 1 casa para frente, mas pode andar 2 casas no primeiro movimento. Captura na diagonal. Se chegar à oitava fileira, deve ser promovido.</p>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <section id="special-movements">
+            <div class="container">
+                <h2>Movimentos Especiais</h2>
+                <div class="movements-cards">
+                    <div>
+                        <img src="./images/roque.png" alt="Movimento Especial Roque">
+                        <article>
+                            <h3>Roque</h3>
+                            <p>Movimento conjunto do rei e de uma torre. O rei move 2 casas em direção à torre e a torre pula para o lado do rei. Condições: rei e torre não podem ter se movido antes; não pode haver peças entre eles; o rei não pode estar em xeque ou passar por casas atacadas.</p>
+                        </article>
+                    </div>
+                    <div>
+                        <img src="./images/promotion.png" alt="Movimento Especial Promoção">
+                        <article>
+                            <h3>Promoção</h3>
+                            <p>Quando um peão chega ao lado oposto, deve ser promovido (geralmente a dama).</p>
+                        </article>
+                    </div>
+                    <div>
+                        <img src="./images/en-passant.png" alt="Movimento Especial En passant">
+                        <article>
+                            <h3>En passant</h3>
+                            <p>Captura especial quando um peão adversário avança 2 casas e para ao lado de um peão. Deve ser feita imediatamente.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="check-checkmate">
+            <div class="container">
+                <h2>Regras de Xeque e Xeque-Mate</h2>
+                <div id="exemplo-check">
+                    <img src="./images/xeque.png" alt="Posição exemplo de Xeque no Xadrez">
+                    <p><strong>Xeque:</strong> rei sob ataque direto. O jogador deve mover-se para sair da ameaça.</p>
+                </div>
+                <div id="exemplo-checkmate">
+                    <p><strong>Xeque-mate:</strong> rei em xeque sem movimentos legais para escapar. Vitória imediata.</p>
+                    <img src="./images/xeque-mate.png" alt="Posição exemplo de Xeque Mate no Xadrez">
+                </div>
+            </div>
+        </section>
+        <section id="draws">
+            <div class="container">
+                <h2>Empates</h2>
+                <p>Afogamento: rei não está em xeque, mas não há movimentos legais.</p>
+                <p>Insuficiência de material: ex.: rei contra rei, rei e bispo contra rei.</p>
+                <p>Repetição tripla: mesma posição repetida 3 vezes.</p>
+                <p>Regra dos 50 lances: sem movimento de peão ou captura em 50 lances.</p>
+                <p>Acordo entre jogadores: ambos podem concordar em empatar.</p>
+            </div>
+        </section>
+        <section id="objective">
+            <div class="container">
+                <h2>Obejtivo do Jogo</h2>
+                <p>"O objetivo é dar xeque-mate ao rei adversário. Não é necessário capturar todas as peças."</p>
+            </div>
+        </section>
+        <section id="labels-rules">
+            <div class="container">
+                <h2>Etiqueta e Regras Oficiais</h2>
+                <ul>
+                    <li>
+                        O jogador das brancas sempre inicia.
+                    </li>
+                    <li>
+                        Regra toque-move: se tocar em uma peça, deve movê-la.
+                    </li>
+                    <li>
+                        Em torneios, usa-se relógio de xadrez e notação algébrica (ex.: e4, Cf3, Dd5).
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="tips">
+            <div class="container">
+                <h2>Dicas para Iniciantes</h2>
+                <ol>
+                    <li>
+                        Controle o centro.
+                    </li>
+                    <li>
+                        Desenvolva suas peças cedo.
+                    </li>
+                    <li>
+                        Proteja o rei com o roque.
+                    </li>
+                    <li>
+                        Não mova a mesma peça várias vezes na abertura.
+                    </li>
+                    <li>
+                        Observe as ameaças antes de atacar.
+                    </li>
+                </ol>
+            </div>
+        </section>
+        <section id="mesage">
+            <div class="container">
+                <h2>Envie uma mensagem</h2>
+                <div>
+                    <form action="#">
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <input type="tel" placeholder="Seu telefone (opicional)">
+                        <textarea placeholder="Sua mensagem" required></textarea>
+                        <button>Enivar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; Todos os direito reservado a Club Chess - 2025</p>
+        </div>
+    </footer>
+</body>
+</html>
